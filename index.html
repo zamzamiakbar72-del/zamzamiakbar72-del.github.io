@@ -64,6 +64,7 @@
       text-decoration: none;
       font-weight: 700;
       transition: 0.2s;
+      cursor: pointer;
     }
     .btn:hover { background: var(--primary-hover); color: #fff; }
     .btn-outline {
@@ -172,7 +173,7 @@
       </div>
       <div class="btn-group">
         <a href="mailto:zamzamiakbar72@gmail.com" class="btn">Email Saya</a>
-        <a href="https://whatsapp.com." target="_blank" rel="noopener noreferrer" class="btn btn-outline">WhatsApp</a>
+        <button type="button" onclick="bukaWA()" class="btn btn-outline">WhatsApp</button>
       </div>
     </div>
   </section>
@@ -180,6 +181,14 @@
   <footer>
     &copy; 2026 Lalu Muhammad Akbar Zamzami. All Rights Reserved.
   </footer>
+
+  <script>
+    function bukaWA() {
+      const nomor = "628214331500";
+      const pesan = encodeURIComponent("Halo Akbar, saya tertarik berdiskusi mengenai kerja sama bisnis.");
+      window.open("https://wa.me" + nomor + "?text=" + pesan, "_blank");
+    }
+  </script>
 
 </body>
 </html>
